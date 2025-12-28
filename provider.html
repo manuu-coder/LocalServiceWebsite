@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Provider Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h2 id="providerName">Provider Name</h2>
+</header>
+
+<section class="card">
+  <p><strong>Category:</strong> <span id="category"></span></p>
+  <p><strong>City:</strong> <span id="city"></span></p>
+  <p><strong>Phone:</strong> <span id="phone"></span></p>
+  <p id="description"></p>
+</section>
+
+<section class="reviews">
+  <h3>Reviews</h3>
+  <div id="reviewList">No reviews yet</div>
+</section>
+
+<section class="card">
+  <h3>Leave a Review</h3>
+  <select id="rating">
+    <option value="5">★★★★★</option>
+    <option value="4">★★★★</option>
+    <option value="3">★★★</option>
+    <option value="2">★★</option>
+    <option value="1">★</option>
+  </select>
+  <textarea id="reviewText" placeholder="Write a review"></textarea>
+  <button onclick="submitReview()">Submit Review</button>
+</section>
+
+<script src="js/provider.js"></script>
+</body>
+</html>
